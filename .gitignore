@@ -1,0 +1,65 @@
+
+# ==============================
+# Python virtual environments
+# ==============================
+.venv/
+venv/
+env/
+
+# ==============================
+# Python cache and compiled files
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ==============================
+# Environment variables and secrets
+# ==============================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ==============================
+# Logs
+# ==============================
+*.log
+logs/
+
+# ==============================
+# Airflow local files
+# ==============================
+airflow.cfg
+airflow.db
+airflow.db-shm
+airflow.db-wal
+airflow_home/
+airflow-logs/
+
+# ==============================
+# Generated ETL data
+# ==============================
+data/staging/
+data/processed/
+data/quarantine/
+data/tmp/
+data/raw/api/
+
+# ==============================
+# Database backups
+# ==============================
+*.bak
+*.trn
+
+# ==============================
+# Operating system files
+# ==============================
+.DS_Store
+Thumbs.db

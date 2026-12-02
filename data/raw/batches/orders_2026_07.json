@@ -1,0 +1,2823 @@
+[
+  {
+    "order_id": "ORD001957",
+    "customer_id": "C00370",
+    "order_date": "17/07/2026",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD014165",
+    "customer_id": "C02698",
+    "order_date": "2026-07-31",
+    "status": "cancelled",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD004995",
+    "customer_id": "C01794",
+    "order_date": "2026-07-31",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD008625",
+    "customer_id": "C02712",
+    "order_date": "2026-07-10",
+    "status": "shipped",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD013307",
+    "customer_id": "C02701",
+    "order_date": "2026-07-21",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD016296",
+    "customer_id": "C03757",
+    "order_date": "2026-07-23",
+    "status": "processing",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD008987",
+    "customer_id": "C00579",
+    "order_date": "2026-07-05",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD014705",
+    "customer_id": "C03135",
+    "order_date": "2026-07-28",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD010292",
+    "customer_id": "C00881",
+    "order_date": "2026-07-24",
+    "status": "processing",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD013382",
+    "customer_id": "C01007",
+    "order_date": "2026-07-11",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD012969",
+    "customer_id": "C00506",
+    "order_date": "2026-07-15",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD017856",
+    "customer_id": "C00458",
+    "order_date": "2026-07-07",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD003723",
+    "customer_id": "C00845",
+    "order_date": "2026-07-05",
+    "status": "cancelled",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD013326",
+    "customer_id": "C01960",
+    "order_date": "2026-07-17",
+    "status": "DELIVERED",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD000396",
+    "customer_id": "C03470",
+    "order_date": "2026-07-23",
+    "status": "shipped",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD005372",
+    "customer_id": "C03298",
+    "order_date": "2026-07-19",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD003288",
+    "customer_id": "C02496",
+    "order_date": "2026-07-29",
+    "status": "cancelled",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD012034",
+    "customer_id": "C00817",
+    "order_date": "2026-07-15",
+    "status": "shipped",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD004545",
+    "customer_id": "C01108",
+    "order_date": "28/07/2026",
+    "status": "shipped",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD018207",
+    "customer_id": "C02807",
+    "order_date": "2026-07-26",
+    "status": "DELIVERED",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD011869",
+    "customer_id": "C02227",
+    "order_date": "21/07/2026",
+    "status": "processing",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD018694",
+    "customer_id": "C01008",
+    "order_date": "2026-07-12",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD009851",
+    "customer_id": "C03199",
+    "order_date": "2026-07-08",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD002254",
+    "customer_id": "C03397",
+    "order_date": "2026-07-27",
+    "status": "cancelled",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD019133",
+    "customer_id": "C00149",
+    "order_date": "2026-07-07",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD007377",
+    "customer_id": "C01867",
+    "order_date": "2026-07-26",
+    "status": "DELIVERED",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD014571",
+    "customer_id": "C01022",
+    "order_date": "2026-07-09",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD002122",
+    "customer_id": "C01959",
+    "order_date": "2026-07-02",
+    "status": "processing",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD001946",
+    "customer_id": "C01923",
+    "order_date": "2026-07-19",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD005700",
+    "customer_id": "C02054",
+    "order_date": "2026-07-14",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD002462",
+    "customer_id": "C00413",
+    "order_date": "2026-07-28",
+    "status": "shipped",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD019075",
+    "customer_id": "C00758",
+    "order_date": "19/07/2026",
+    "status": "DELIVERED",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD012247",
+    "customer_id": "C00543",
+    "order_date": "12/07/2026",
+    "status": "shipped",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD007118",
+    "customer_id": "C02115",
+    "order_date": "2026-07-05",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD015223",
+    "customer_id": "C01516",
+    "order_date": "2026-07-12",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD006393",
+    "customer_id": "C00976",
+    "order_date": "2026-07-26",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD004000",
+    "customer_id": "C03304",
+    "order_date": "2026-07-22",
+    "status": "cancelled",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD000452",
+    "customer_id": "C01094",
+    "order_date": "2026-07-09",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD010834",
+    "customer_id": "C00483",
+    "order_date": "2026-07-13",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD003212",
+    "customer_id": "C03210",
+    "order_date": "2026-07-13",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD010235",
+    "customer_id": "C00324",
+    "order_date": "2026-07-04",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD005553",
+    "customer_id": "C03442",
+    "order_date": "2026-07-11",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD002531",
+    "customer_id": "C02621",
+    "order_date": "2026-07-14",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD012359",
+    "customer_id": "C00109",
+    "order_date": "2026-07-19",
+    "status": "shipped",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD011699",
+    "customer_id": "C00908",
+    "order_date": "2026-07-04",
+    "status": "shipped",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD005097",
+    "customer_id": "C02592",
+    "order_date": "2026-07-20",
+    "status": "shipped",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD007933",
+    "customer_id": "C01732",
+    "order_date": "2026-07-30",
+    "status": "shipped",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD013773",
+    "customer_id": "C00225",
+    "order_date": "27/07/2026",
+    "status": "RETURNED",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD014396",
+    "customer_id": "C03756",
+    "order_date": "15/07/2026",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD008619",
+    "customer_id": "C03440",
+    "order_date": "12/07/2026",
+    "status": "shipped",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD001373",
+    "customer_id": "C01936",
+    "order_date": "2026-07-05",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD018007",
+    "customer_id": "C00371",
+    "order_date": "2026-07-11",
+    "status": "processing",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD001444",
+    "customer_id": "C02496",
+    "order_date": "2026-07-10",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD005771",
+    "customer_id": "C03173",
+    "order_date": "2026-07-31",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD003485",
+    "customer_id": "C02889",
+    "order_date": "2026-07-23",
+    "status": "shipped",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD013612",
+    "customer_id": "C00268",
+    "order_date": "2026-07-12",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD005238",
+    "customer_id": "C02065",
+    "order_date": "2026-07-29",
+    "status": "processing",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD008658",
+    "customer_id": "C01777",
+    "order_date": "2026-07-04",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD016597",
+    "customer_id": "C01944",
+    "order_date": "2026-07-21",
+    "status": "processing",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD014838",
+    "customer_id": "C02268",
+    "order_date": "2026-07-19",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD008781",
+    "customer_id": "C01121",
+    "order_date": "2026-07-02",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD004273",
+    "customer_id": "C01233",
+    "order_date": "2026-07-25",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD016934",
+    "customer_id": "C02044",
+    "order_date": "2026-07-29",
+    "status": "DELIVERED",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD016723",
+    "customer_id": "C02158",
+    "order_date": "2026-07-03",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD010399",
+    "customer_id": "C01860",
+    "order_date": "2026-07-16",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD009643",
+    "customer_id": "C01854",
+    "order_date": "2026-07-03",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD008720",
+    "customer_id": "C02161",
+    "order_date": "2026-07-15",
+    "status": "processing",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD002719",
+    "customer_id": "C00415",
+    "order_date": "2026-07-25",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD004770",
+    "customer_id": "C00105",
+    "order_date": "2026-07-13",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD004198",
+    "customer_id": "C01236",
+    "order_date": "2026-07-26",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD002222",
+    "customer_id": "C90758",
+    "order_date": "2026-07-29",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD011513",
+    "customer_id": "C01715",
+    "order_date": "2026-07-18",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD011133",
+    "customer_id": "C03252",
+    "order_date": "2026-07-23",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD000255",
+    "customer_id": "C02063",
+    "order_date": "2026-07-27",
+    "status": "shipped",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD001249",
+    "customer_id": "C02810",
+    "order_date": "2026-07-18",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD004017",
+    "customer_id": "C01658",
+    "order_date": "2026-07-01",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD015635",
+    "customer_id": "C03197",
+    "order_date": "2026-07-18",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD008363",
+    "customer_id": "C01739",
+    "order_date": "18/07/2026",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD009962",
+    "customer_id": "C03717",
+    "order_date": "08/07/2026",
+    "status": "processing",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD004350",
+    "customer_id": "C01930",
+    "order_date": "2026-07-10",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD014137",
+    "customer_id": "C03727",
+    "order_date": "2026-07-24",
+    "status": "shipped",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD008585",
+    "customer_id": "C02709",
+    "order_date": "12/07/2026",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD007901",
+    "customer_id": "C02628",
+    "order_date": "2026-07-13",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD003545",
+    "customer_id": "C03668",
+    "order_date": "2026-07-03",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD013218",
+    "customer_id": "C00514",
+    "order_date": "2026-07-26",
+    "status": "cancelled",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD016708",
+    "customer_id": "C02078",
+    "order_date": "2026-07-29",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD013125",
+    "customer_id": "C01049",
+    "order_date": "2026-07-07",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD011334",
+    "customer_id": "C02129",
+    "order_date": "2026-07-21",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD018997",
+    "customer_id": "C00875",
+    "order_date": "2026-07-28",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD003058",
+    "customer_id": "C02179",
+    "order_date": "2026-07-23",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD013926",
+    "customer_id": "C01016",
+    "order_date": "2026-07-02",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD017394",
+    "customer_id": "C00236",
+    "order_date": "03/07/2026",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD010325",
+    "customer_id": "C02474",
+    "order_date": "2026-07-20",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD007594",
+    "customer_id": "C02932",
+    "order_date": "2026-07-10",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD005888",
+    "customer_id": "C03259",
+    "order_date": "2026-07-15",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD003309",
+    "customer_id": "C02057",
+    "order_date": "2026-07-30",
+    "status": "processing",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD018390",
+    "customer_id": "C01814",
+    "order_date": "2026-07-11",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD005608",
+    "customer_id": "C01556",
+    "order_date": "2026-07-17",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD004539",
+    "customer_id": "C01467",
+    "order_date": "2026-07-28",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD007935",
+    "customer_id": "C01255",
+    "order_date": "2026-07-27",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD009899",
+    "customer_id": "C02346",
+    "order_date": "2026-07-13",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD010574",
+    "customer_id": "C02692",
+    "order_date": "2026-07-21",
+    "status": "cancelled",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD019181",
+    "customer_id": "C03155",
+    "order_date": "2026-07-20",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD009447",
+    "customer_id": "C01432",
+    "order_date": "17/07/2026",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD012289",
+    "customer_id": "C00498",
+    "order_date": "2026-07-20",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD018555",
+    "customer_id": "C01051",
+    "order_date": "12/07/2026",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD015866",
+    "customer_id": "C03448",
+    "order_date": "2026-07-25",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD008536",
+    "customer_id": "C02308",
+    "order_date": "2026-07-03",
+    "status": "processing",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD018558",
+    "customer_id": "C02515",
+    "order_date": "2026-07-04",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD017283",
+    "customer_id": "C00384",
+    "order_date": "2026-07-10",
+    "status": "shipped",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD001075",
+    "customer_id": "C01036",
+    "order_date": "10/07/2026",
+    "status": "returned",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD017385",
+    "customer_id": "C02348",
+    "order_date": "2026-07-13",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD013925",
+    "customer_id": "C02730",
+    "order_date": "2026-07-12",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD015832",
+    "customer_id": "C00220",
+    "order_date": "2026-07-31",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD010953",
+    "customer_id": "C03071",
+    "order_date": "2026-07-02",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD012428",
+    "customer_id": "C03419",
+    "order_date": "2026-07-26",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD009256",
+    "customer_id": "C01930",
+    "order_date": "2026-07-22",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD011600",
+    "customer_id": "C02352",
+    "order_date": "05/07/2026",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD017038",
+    "customer_id": "C00914",
+    "order_date": "2026-07-24",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD002990",
+    "customer_id": "C01591",
+    "order_date": "2026-07-10",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD015335",
+    "customer_id": "C00641",
+    "order_date": "2026-07-17",
+    "status": "processing",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD014413",
+    "customer_id": "C00984",
+    "order_date": "08/07/2026",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD001225",
+    "customer_id": "C01634",
+    "order_date": "2026-07-06",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD011212",
+    "customer_id": "C03064",
+    "order_date": "2026-07-27",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD001191",
+    "customer_id": "C02885",
+    "order_date": "2026-07-27",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD012331",
+    "customer_id": "C03542",
+    "order_date": "2026-07-09",
+    "status": "returned",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD017765",
+    "customer_id": "C01233",
+    "order_date": "17/07/2026",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD001313",
+    "customer_id": "C02291",
+    "order_date": "2026-07-31",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD000892",
+    "customer_id": "C02577",
+    "order_date": "2026-07-12",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD011521",
+    "customer_id": "C03505",
+    "order_date": "2026-07-15",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD006284",
+    "customer_id": "C00231",
+    "order_date": "2026-07-02",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD005263",
+    "customer_id": "C03351",
+    "order_date": "2026-07-13",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD007027",
+    "customer_id": "C00890",
+    "order_date": "2026-07-31",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD010281",
+    "customer_id": "C02933",
+    "order_date": "2026-07-02",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD001295",
+    "customer_id": "C03375",
+    "order_date": "2026-07-12",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD002753",
+    "customer_id": "C03517",
+    "order_date": "2026-07-12",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD010036",
+    "customer_id": "C00219",
+    "order_date": "2026-07-10",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD006503",
+    "customer_id": "C00838",
+    "order_date": "06/07/2026",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD009970",
+    "customer_id": "C02058",
+    "order_date": "2026-07-29",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD002845",
+    "customer_id": "C01178",
+    "order_date": "2026-07-26",
+    "status": "CANCELLED",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD003324",
+    "customer_id": "C00773",
+    "order_date": "2026-07-11",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD013446",
+    "customer_id": "C00485",
+    "order_date": "2026-07-09",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD006258",
+    "customer_id": "C00455",
+    "order_date": "2026-07-05",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD001014",
+    "customer_id": "C01656",
+    "order_date": "2026-07-18",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD004673",
+    "customer_id": "C02040",
+    "order_date": "2026-07-08",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD017656",
+    "customer_id": "C03377",
+    "order_date": "2026-07-13",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD008085",
+    "customer_id": "C01285",
+    "order_date": "03/07/2026",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD016901",
+    "customer_id": "C02881",
+    "order_date": "2026-07-26",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD007998",
+    "customer_id": "C01676",
+    "order_date": "2026-07-25",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD016797",
+    "customer_id": "C03739",
+    "order_date": "20/07/2026",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD016054",
+    "customer_id": "C01308",
+    "order_date": "2026-07-05",
+    "status": "returned",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD012487",
+    "customer_id": "C02246",
+    "order_date": "2026-07-18",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD005140",
+    "customer_id": "C02597",
+    "order_date": "2026-07-01",
+    "status": "cancelled",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD019016",
+    "customer_id": "C02218",
+    "order_date": "27/07/2026",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD015797",
+    "customer_id": "C02778",
+    "order_date": "2026-07-09",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD009810",
+    "customer_id": "C02766",
+    "order_date": "2026-07-19",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD017262",
+    "customer_id": "C02035",
+    "order_date": "2026-07-19",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD018691",
+    "customer_id": "C02314",
+    "order_date": "2026-07-20",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD002937",
+    "customer_id": "C01380",
+    "order_date": "06/07/2026",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD006345",
+    "customer_id": "C00223",
+    "order_date": "2026-07-12",
+    "status": "processing",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD009256",
+    "customer_id": "C01930",
+    "order_date": "2026-07-22",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD001751",
+    "customer_id": "C03102",
+    "order_date": "2026-07-31",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD016304",
+    "customer_id": "C02485",
+    "order_date": "25/07/2026",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD005565",
+    "customer_id": "C01766",
+    "order_date": "2026-07-01",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD011114",
+    "customer_id": "C01553",
+    "order_date": "2026-07-05",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD001726",
+    "customer_id": "C02635",
+    "order_date": "2026-07-13",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD007547",
+    "customer_id": "C02823",
+    "order_date": "2026-07-06",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD003605",
+    "customer_id": "C03218",
+    "order_date": "2026-07-22",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD015921",
+    "customer_id": "C03604",
+    "order_date": "29/07/2026",
+    "status": "returned",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD018299",
+    "customer_id": "C01200",
+    "order_date": "2026-07-14",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD010319",
+    "customer_id": "C00661",
+    "order_date": "2026-07-19",
+    "status": "cancelled",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD007569",
+    "customer_id": "C03137",
+    "order_date": "2026-07-16",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD018992",
+    "customer_id": "C02403",
+    "order_date": "2026-07-13",
+    "status": "cancelled",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD007269",
+    "customer_id": "C02938",
+    "order_date": "2026-07-23",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD002137",
+    "customer_id": "C01928",
+    "order_date": "2026-07-20",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD016521",
+    "customer_id": "C01483",
+    "order_date": "2026-07-12",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD009341",
+    "customer_id": "C01668",
+    "order_date": "2026-07-10",
+    "status": "PROCESSING",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD007519",
+    "customer_id": "C00024",
+    "order_date": "2026-07-28",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD015918",
+    "customer_id": "C02858",
+    "order_date": "2026-07-18",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD013719",
+    "customer_id": "C02713",
+    "order_date": "2026-07-02",
+    "status": "shipped",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD003626",
+    "customer_id": "C02416",
+    "order_date": "2026-07-16",
+    "status": "shipped",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD006631",
+    "customer_id": "C00781",
+    "order_date": "2026-07-09",
+    "status": "shipped",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD015921",
+    "customer_id": "C03604",
+    "order_date": "29/07/2026",
+    "status": "returned",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD006631",
+    "customer_id": "C00781",
+    "order_date": "2026-07-09",
+    "status": "shipped",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD013208",
+    "customer_id": "C02201",
+    "order_date": "2026-07-22",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD002878",
+    "customer_id": "C03560",
+    "order_date": "2026-07-08",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD006272",
+    "customer_id": "C01650",
+    "order_date": "2026-07-25",
+    "status": "shipped",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD009424",
+    "customer_id": "C02174",
+    "order_date": "2026-07-23",
+    "status": "shipped",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD013441",
+    "customer_id": "C03248",
+    "order_date": "2026-07-11",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD003680",
+    "customer_id": "C00589",
+    "order_date": "2026-07-04",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD019118",
+    "customer_id": "C00657",
+    "order_date": "2026-07-24",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD005029",
+    "customer_id": "C02332",
+    "order_date": "2026-07-03",
+    "status": "shipped",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD013103",
+    "customer_id": "C02737",
+    "order_date": "2026-07-21",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD003064",
+    "customer_id": "C00465",
+    "order_date": "2026-07-10",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD015134",
+    "customer_id": "C02946",
+    "order_date": "2026-07-31",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD017984",
+    "customer_id": "C01249",
+    "order_date": "2026-07-26",
+    "status": "SHIPPED",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD015098",
+    "customer_id": "C02032",
+    "order_date": "2026-07-02",
+    "status": "processing",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD015260",
+    "customer_id": "C01471",
+    "order_date": "2026-07-25",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD013965",
+    "customer_id": "C02029",
+    "order_date": "08/07/2026",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD016304",
+    "customer_id": "C02485",
+    "order_date": "25/07/2026",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD002985",
+    "customer_id": "C00112",
+    "order_date": "21/07/2026",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD010342",
+    "customer_id": "C00387",
+    "order_date": "2026-07-12",
+    "status": "cancelled",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD008270",
+    "customer_id": "C00691",
+    "order_date": "2026-07-21",
+    "status": "processing",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD007638",
+    "customer_id": "C92957",
+    "order_date": "2026-07-08",
+    "status": "shipped",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD003678",
+    "customer_id": "C02120",
+    "order_date": "01/07/2026",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD009157",
+    "customer_id": "C02041",
+    "order_date": "2026-07-14",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD013806",
+    "customer_id": "C03537",
+    "order_date": "2026-07-06",
+    "status": "processing",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD005476",
+    "customer_id": "C00083",
+    "order_date": "2026-07-19",
+    "status": "processing",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD000855",
+    "customer_id": "C02870",
+    "order_date": "2026-07-20",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD002687",
+    "customer_id": "C01454",
+    "order_date": "2026-07-20",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD007710",
+    "customer_id": "C01279",
+    "order_date": "2026-07-29",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD008367",
+    "customer_id": "C00147",
+    "order_date": "2026-07-17",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD010342",
+    "customer_id": "C00387",
+    "order_date": "2026-07-12",
+    "status": "cancelled",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD018746",
+    "customer_id": "C03480",
+    "order_date": "2026-07-11",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD012917",
+    "customer_id": "C01081",
+    "order_date": "2026-07-24",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD005110",
+    "customer_id": "C02645",
+    "order_date": "2026-07-05",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD000634",
+    "customer_id": "C01587",
+    "order_date": "2026-07-21",
+    "status": "processing",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD018638",
+    "customer_id": "C03275",
+    "order_date": "2026-07-01",
+    "status": "processing",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD000693",
+    "customer_id": "C01060",
+    "order_date": "2026-07-11",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD007094",
+    "customer_id": "C01682",
+    "order_date": "2026-07-15",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD011827",
+    "customer_id": "C02637",
+    "order_date": "2026-07-15",
+    "status": "cancelled",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD018910",
+    "customer_id": "C03598",
+    "order_date": "2026-07-12",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD000254",
+    "customer_id": "C01566",
+    "order_date": "2026-07-22",
+    "status": "processing",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD001509",
+    "customer_id": "C02803",
+    "order_date": "2026-07-10",
+    "status": "DELIVERED",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD012204",
+    "customer_id": "C00015",
+    "order_date": "2026-07-16",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD013335",
+    "customer_id": "C03628",
+    "order_date": "2026-07-22",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD007302",
+    "customer_id": "C02657",
+    "order_date": "2026-07-12",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD001961",
+    "customer_id": "C00008",
+    "order_date": "2026-07-22",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD010223",
+    "customer_id": "C00642",
+    "order_date": "2026-07-29",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD003501",
+    "customer_id": "C03376",
+    "order_date": "2026-07-30",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD015350",
+    "customer_id": "C01196",
+    "order_date": "2026-07-26",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD006826",
+    "customer_id": "C00668",
+    "order_date": "2026-07-08",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD005771",
+    "customer_id": "C03173",
+    "order_date": "2026-07-31",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD018192",
+    "customer_id": "C01464",
+    "order_date": "2026-07-23",
+    "status": "DELIVERED",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD006437",
+    "customer_id": "C02264",
+    "order_date": "2026-07-30",
+    "status": "shipped",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD018184",
+    "customer_id": "C00605",
+    "order_date": "2026-07-02",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD011519",
+    "customer_id": "C02597",
+    "order_date": "2026-07-25",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD002222",
+    "customer_id": "C90758",
+    "order_date": "2026-07-29",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD006940",
+    "customer_id": "C03210",
+    "order_date": "2026-07-06",
+    "status": "cancelled",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD015649",
+    "customer_id": "C00713",
+    "order_date": "2026-07-11",
+    "status": "cancelled",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD000495",
+    "customer_id": "C03707",
+    "order_date": "2026-07-04",
+    "status": "processing",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD000708",
+    "customer_id": "C01684",
+    "order_date": "2026-07-28",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD017109",
+    "customer_id": "C02940",
+    "order_date": "2026-07-16",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD015691",
+    "customer_id": "C01965",
+    "order_date": "2026-07-12",
+    "status": "processing",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD013025",
+    "customer_id": "C01580",
+    "order_date": "2026-07-08",
+    "status": "shipped",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD014280",
+    "customer_id": "C02643",
+    "order_date": "2026-07-03",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD002098",
+    "customer_id": "C02479",
+    "order_date": "13/07/2026",
+    "status": "processing",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD009577",
+    "customer_id": "C01581",
+    "order_date": "2026-07-26",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD007049",
+    "customer_id": "C01256",
+    "order_date": "2026-07-18",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD000777",
+    "customer_id": "C01685",
+    "order_date": "2026-07-12",
+    "status": "shipped",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD002650",
+    "customer_id": "C00609",
+    "order_date": "2026-07-23",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD000755",
+    "customer_id": "C00550",
+    "order_date": "27/07/2026",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD009432",
+    "customer_id": "C02548",
+    "order_date": "2026-07-30",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD016028",
+    "customer_id": "C00466",
+    "order_date": "2026-07-11",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD011504",
+    "customer_id": "C00953",
+    "order_date": "08/07/2026",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD001953",
+    "customer_id": "C00862",
+    "order_date": "2026-07-04",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD004849",
+    "customer_id": "C00808",
+    "order_date": "2026-07-18",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD007594",
+    "customer_id": "C02932",
+    "order_date": "2026-07-10",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD019038",
+    "customer_id": "C01849",
+    "order_date": "2026-07-29",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD014074",
+    "customer_id": "C01173",
+    "order_date": "2026-07-04",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD005099",
+    "customer_id": "C01383",
+    "order_date": "2026-07-01",
+    "status": "cancelled",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD003534",
+    "customer_id": "C02328",
+    "order_date": "2026-07-09",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD012556",
+    "customer_id": "C03627",
+    "order_date": "2026-07-26",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD001685",
+    "customer_id": "C01662",
+    "order_date": "2026-07-28",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD002338",
+    "customer_id": "C02253",
+    "order_date": "2026-07-09",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD012565",
+    "customer_id": "C00586",
+    "order_date": "2026-07-12",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD017795",
+    "customer_id": "C03125",
+    "order_date": "2026-07-10",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD011346",
+    "customer_id": "C01063",
+    "order_date": "2026-07-08",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD013281",
+    "customer_id": "C01381",
+    "order_date": "2026-07-10",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD000765",
+    "customer_id": "C95459",
+    "order_date": "2026-07-17",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD015518",
+    "customer_id": "C03549",
+    "order_date": "2026-07-30",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD019016",
+    "customer_id": "C02218",
+    "order_date": "27/07/2026",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD019055",
+    "customer_id": "C00098",
+    "order_date": "2026-07-02",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD018147",
+    "customer_id": "C02732",
+    "order_date": "2026-07-31",
+    "status": "shipped",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD000900",
+    "customer_id": "C01705",
+    "order_date": "2026-07-27",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD004496",
+    "customer_id": "C01711",
+    "order_date": "2026-07-15",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD017373",
+    "customer_id": "C00754",
+    "order_date": "2026-07-01",
+    "status": "processing",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD016945",
+    "customer_id": "C02683",
+    "order_date": "2026-07-30",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD007202",
+    "customer_id": "C02472",
+    "order_date": "2026-07-22",
+    "status": "processing",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD011353",
+    "customer_id": "C02854",
+    "order_date": "20/07/2026",
+    "status": "shipped",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD000983",
+    "customer_id": "C02861",
+    "order_date": "22/07/2026",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD007761",
+    "customer_id": "C00947",
+    "order_date": "04/07/2026",
+    "status": "returned",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD004468",
+    "customer_id": "C00825",
+    "order_date": "2026-07-13",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD018194",
+    "customer_id": "C00597",
+    "order_date": "2026-07-11",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD002593",
+    "customer_id": "C01372",
+    "order_date": "2026-07-11",
+    "status": "shipped",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD007217",
+    "customer_id": "C01873",
+    "order_date": "2026-07-27",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD011627",
+    "customer_id": "C01623",
+    "order_date": "2026-07-19",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD007156",
+    "customer_id": "C02494",
+    "order_date": "2026-07-21",
+    "status": "shipped",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD011233",
+    "customer_id": "C02306",
+    "order_date": "2026-07-04",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD007919",
+    "customer_id": "C01455",
+    "order_date": "2026-07-08",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD011989",
+    "customer_id": "C03663",
+    "order_date": "2026-07-04",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD013971",
+    "customer_id": "C01748",
+    "order_date": "2026-07-30",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD018479",
+    "customer_id": "C03095",
+    "order_date": "2026-07-09",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD007696",
+    "customer_id": "C01382",
+    "order_date": "2026-07-14",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD005534",
+    "customer_id": "C00574",
+    "order_date": "2026-07-27",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD014684",
+    "customer_id": "C00794",
+    "order_date": "2026-07-17",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD013243",
+    "customer_id": "C00006",
+    "order_date": "2026-07-18",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD014598",
+    "customer_id": "C01107",
+    "order_date": "2026-07-30",
+    "status": "processing",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD016933",
+    "customer_id": "C02026",
+    "order_date": "2026-07-24",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD009973",
+    "customer_id": "C02462",
+    "order_date": "2026-07-09",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD008575",
+    "customer_id": "C01006",
+    "order_date": "2026-07-07",
+    "status": "processing",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD017957",
+    "customer_id": "C00065",
+    "order_date": "2026-07-07",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD001299",
+    "customer_id": "C02749",
+    "order_date": "2026-07-30",
+    "status": "shipped",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD007491",
+    "customer_id": "C02736",
+    "order_date": "2026-07-13",
+    "status": "returned",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD005602",
+    "customer_id": "C00963",
+    "order_date": "2026-07-04",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD016510",
+    "customer_id": "C02554",
+    "order_date": "2026-07-22",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD012930",
+    "customer_id": "C02033",
+    "order_date": "2026-07-24",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD002721",
+    "customer_id": "C03182",
+    "order_date": "2026-07-31",
+    "status": "returned",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD002276",
+    "customer_id": "C01140",
+    "order_date": "2026-07-30",
+    "status": "returned",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD010124",
+    "customer_id": "C02095",
+    "order_date": "2026-07-07",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD006797",
+    "customer_id": "C00793",
+    "order_date": "2026-07-28",
+    "status": "processing",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD002088",
+    "customer_id": "C03668",
+    "order_date": "2026-07-13",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD014004",
+    "customer_id": "C00867",
+    "order_date": "2026-07-27",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD002927",
+    "customer_id": "C02360",
+    "order_date": "2026-07-03",
+    "status": "processing",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD000312",
+    "customer_id": "C02667",
+    "order_date": "2026-07-14",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD010734",
+    "customer_id": "C03202",
+    "order_date": "2026-07-17",
+    "status": "processing",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD001434",
+    "customer_id": "C03288",
+    "order_date": "2026-07-10",
+    "status": "shipped",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD016214",
+    "customer_id": "C03096",
+    "order_date": "2026-07-06",
+    "status": "shipped",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD003159",
+    "customer_id": "C03485",
+    "order_date": "05/07/2026",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD007015",
+    "customer_id": "C02192",
+    "order_date": "2026-07-25",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD012858",
+    "customer_id": "C00959",
+    "order_date": "2026-07-28",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD003052",
+    "customer_id": "C03144",
+    "order_date": "2026-07-09",
+    "status": "processing",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD014668",
+    "customer_id": "C03684",
+    "order_date": "2026-07-29",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD003158",
+    "customer_id": "C00174",
+    "order_date": "2026-07-15",
+    "status": "cancelled",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD003318",
+    "customer_id": "C01559",
+    "order_date": "2026-07-27",
+    "status": "processing",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD010221",
+    "customer_id": "C02029",
+    "order_date": "2026-07-27",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD011053",
+    "customer_id": "C00581",
+    "order_date": "2026-07-01",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD001993",
+    "customer_id": "C03125",
+    "order_date": "2026-07-02",
+    "status": "returned",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD003826",
+    "customer_id": "C00606",
+    "order_date": "2026-07-01",
+    "status": "shipped",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD015536",
+    "customer_id": "C01470",
+    "order_date": "2026-07-15",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD017420",
+    "customer_id": "C02262",
+    "order_date": "2026-07-25",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD016137",
+    "customer_id": "C01300",
+    "order_date": "2026-07-09",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD007666",
+    "customer_id": "C00149",
+    "order_date": "2026-07-20",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD000292",
+    "customer_id": "C01322",
+    "order_date": "2026-07-29",
+    "status": "processing",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD011101",
+    "customer_id": "C00221",
+    "order_date": "08/07/2026",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD007916",
+    "customer_id": "C00892",
+    "order_date": "2026-07-13",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD001859",
+    "customer_id": "C00506",
+    "order_date": "2026-07-18",
+    "status": "shipped",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD018883",
+    "customer_id": "C02838",
+    "order_date": "2026-07-08",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD004809",
+    "customer_id": "C00485",
+    "order_date": "2026-07-11",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD005980",
+    "customer_id": "C03397",
+    "order_date": "2026-07-10",
+    "status": "processing",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD008757",
+    "customer_id": "C02864",
+    "order_date": "2026-07-09",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD007631",
+    "customer_id": "C03393",
+    "order_date": "2026-07-20",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD011956",
+    "customer_id": "C01921",
+    "order_date": "2026-07-13",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD011101",
+    "customer_id": "C00221",
+    "order_date": "08/07/2026",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD005027",
+    "customer_id": "C01762",
+    "order_date": "2026-07-15",
+    "status": "shipped",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD018347",
+    "customer_id": "C00344",
+    "order_date": "2026-07-14",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD002603",
+    "customer_id": "C00670",
+    "order_date": "2026-07-03",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD007211",
+    "customer_id": "C01583",
+    "order_date": "2026-07-09",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD014584",
+    "customer_id": "C00824",
+    "order_date": "2026-07-11",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD004752",
+    "customer_id": "C01907",
+    "order_date": "2026-07-08",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD006132",
+    "customer_id": "C00965",
+    "order_date": "2026-07-26",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD012569",
+    "customer_id": "C00870",
+    "order_date": "2026-07-08",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD014403",
+    "customer_id": "C01614",
+    "order_date": "2026-07-18",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD005927",
+    "customer_id": "C00183",
+    "order_date": "2026-07-28",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD007314",
+    "customer_id": "C00464",
+    "order_date": "2026-07-18",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD009098",
+    "customer_id": "C03179",
+    "order_date": "2026-07-20",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD008526",
+    "customer_id": "C00966",
+    "order_date": "2026-07-07",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD001919",
+    "customer_id": "C01266",
+    "order_date": "2026-07-15",
+    "status": "shipped",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD003054",
+    "customer_id": "C02622",
+    "order_date": "2026-07-16",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD003941",
+    "customer_id": "C02481",
+    "order_date": "2026-07-20",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD002004",
+    "customer_id": "C02171",
+    "order_date": "2026-07-30",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD005744",
+    "customer_id": "C01052",
+    "order_date": "05/07/2026",
+    "status": "shipped",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD018837",
+    "customer_id": "C03355",
+    "order_date": "2026-07-05",
+    "status": "cancelled",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD011267",
+    "customer_id": "C01826",
+    "order_date": "2026-07-19",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD007967",
+    "customer_id": "C02698",
+    "order_date": "2026-07-20",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD002769",
+    "customer_id": "C03758",
+    "order_date": "2026-07-28",
+    "status": "processing",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD013193",
+    "customer_id": "C02663",
+    "order_date": "2026-07-10",
+    "status": "shipped",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD006756",
+    "customer_id": "C00189",
+    "order_date": "2026-07-19",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD016957",
+    "customer_id": "C03008",
+    "order_date": "2026-07-27",
+    "status": "processing",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD010927",
+    "customer_id": "C02841",
+    "order_date": "2026-07-21",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD004040",
+    "customer_id": "C03455",
+    "order_date": "2026-07-02",
+    "status": "shipped",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD015002",
+    "customer_id": "C02370",
+    "order_date": "2026-07-03",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD016838",
+    "customer_id": "C01004",
+    "order_date": "2026-07-17",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD014698",
+    "customer_id": "C03070",
+    "order_date": "2026-07-30",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD003170",
+    "customer_id": "C02865",
+    "order_date": "23/07/2026",
+    "status": "cancelled",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD002900",
+    "customer_id": "C01469",
+    "order_date": "2026-07-20",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD007012",
+    "customer_id": "C01890",
+    "order_date": "2026-07-11",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD002246",
+    "customer_id": "C03518",
+    "order_date": "2026-07-22",
+    "status": "cancelled",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD013806",
+    "customer_id": "C03537",
+    "order_date": "2026-07-06",
+    "status": "processing",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD013686",
+    "customer_id": "C02435",
+    "order_date": "2026-07-29",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD012714",
+    "customer_id": "C03193",
+    "order_date": "2026-07-21",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD006516",
+    "customer_id": "C03595",
+    "order_date": "2026-07-06",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD017692",
+    "customer_id": "C02376",
+    "order_date": "2026-07-19",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD001737",
+    "customer_id": "C00231",
+    "order_date": "2026-07-17",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD009034",
+    "customer_id": "C00111",
+    "order_date": "30/07/2026",
+    "status": "processing",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD008779",
+    "customer_id": "C00312",
+    "order_date": "2026-07-19",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD002628",
+    "customer_id": "C02324",
+    "order_date": "2026-07-22",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD006695",
+    "customer_id": "C01630",
+    "order_date": "2026-07-08",
+    "status": "returned",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD001747",
+    "customer_id": "C00573",
+    "order_date": "2026-07-29",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD011715",
+    "customer_id": "C02314",
+    "order_date": "2026-07-16",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD011112",
+    "customer_id": "C00909",
+    "order_date": "2026-07-31",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD017796",
+    "customer_id": "C00980",
+    "order_date": "2026-07-21",
+    "status": "delivered",
+    "payment_method": "credit_card"
+  },
+  {
+    "order_id": "ORD018490",
+    "customer_id": "C01820",
+    "order_date": "2026-07-02",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD011863",
+    "customer_id": "C00562",
+    "order_date": "30/07/2026",
+    "status": "delivered",
+    "payment_method": "paypal"
+  },
+  {
+    "order_id": "ORD000469",
+    "customer_id": "C01247",
+    "order_date": "2026-07-25",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD003003",
+    "customer_id": "C00007",
+    "order_date": "2026-07-07",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD011258",
+    "customer_id": "C01914",
+    "order_date": "2026-07-12",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD017188",
+    "customer_id": "C03176",
+    "order_date": "2026-07-21",
+    "status": "cancelled",
+    "payment_method": "cash_on_delivery"
+  },
+  {
+    "order_id": "ORD000839",
+    "customer_id": "C02166",
+    "order_date": "2026-07-07",
+    "status": "shipped",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD000308",
+    "customer_id": "C01129",
+    "order_date": "2026-07-16",
+    "status": "delivered",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD008836",
+    "customer_id": "C02602",
+    "order_date": "2026-07-22",
+    "status": "delivered",
+    "payment_method": "wallet"
+  },
+  {
+    "order_id": "ORD002325",
+    "customer_id": "C00768",
+    "order_date": "2026-07-26",
+    "status": "SHIPPED",
+    "payment_method": "bank_transfer"
+  },
+  {
+    "order_id": "ORD017428",
+    "customer_id": "C02308",
+    "order_date": "2026-07-08",
+    "status": "delivered",
+    "payment_method": "cash_on_delivery"
+  }
+]
